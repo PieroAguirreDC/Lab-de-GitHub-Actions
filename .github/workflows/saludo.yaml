@@ -1,0 +1,17 @@
+name: Demostracion de un pipeline de GithubActions
+
+on:
+  push:
+    branches:
+      -main
+      -develop
+jobs:
+  saludo:
+    runs-on:  ubuntu-latest
+    steps: 
+      -name: Saludo desde main
+        if: github.ref == 'refs/heads/main'
+        run: echo "Saludo desde main, soy Piero Aguirre"
+        
+      -name: Saludo desde develop
+        run: echo "Saludo desde develop, soy Piero Aguirre"
