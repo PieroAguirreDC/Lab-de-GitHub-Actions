@@ -3,11 +3,12 @@ name: Demostracion de un pipeline de GithubActions
 on:
   push:
     branches:
-      -main
-      -develop
+      - main
+      - develop
+
 jobs:
   saludo:
-    runs-on:  ubuntu-latest
+    runs-on: ubuntu-latest
     env:
       MI_NOMBRE: "Piero Aguirre"
     steps:
